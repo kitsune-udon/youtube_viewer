@@ -1,0 +1,11 @@
+dist
+node_modules
+*.local
+.DS_Store
+*.d.ts
+coverage
+.vscode
+.idea
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
